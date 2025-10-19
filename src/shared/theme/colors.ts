@@ -1,0 +1,17 @@
+export const colors = {
+  background: "#0E0E0E",
+  card: "#1A1A1A",
+  orange: "#FF7A00",
+  gray: "#8A8A8A",
+  white: "#FFFFFF",
+  green: "#4CAF50",
+  red: "#E53935",
+  tabInactive: "#6C6C6C",
+  textSecondary: "#AEAEAE",
+  sectionBorder: "#1F1F1F",
+  gray700: "#616161",
+  orangeVivid: "#FE5900",
+  orangeSoft: "#FF9332",
+  orangeCoral: "#FF6443",
+  orangeAmber: "#FF9800",
+};
